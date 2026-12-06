@@ -5,8 +5,11 @@
       "Bash(python3 outils/marche.py:*)",
       "Bash(py outils/marche.py:*)",
       "WebSearch",
-      "Write(rapports/**)",
-      "Write(config.json)"
+      "Edit(rapports/**)",
+      "Edit(config.json)",
+      "Bash(python --version)",
+      "Bash(python3 --version)",
+      "Bash(py --version)"
     ]
   }
 }
