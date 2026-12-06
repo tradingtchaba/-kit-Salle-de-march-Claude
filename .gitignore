@@ -1,0 +1,4 @@
+config.json
+rapports/*.md
+__pycache__/
+.claude/settings.local.json
